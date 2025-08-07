@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Art Gallery | Home</title>
+  <link rel="stylesheet" href="css/styles.css" />
+  <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" />
+</head>
+<body>
+
+  <!-- Header / Navbar -->
+  <header>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary">
+      <div class="container">
+        <a class="navbar-brand mx-auto" href="#">Art Gallery</a>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="jumbotron text-center bg-light mb-0">
+    <div class="container">
+      <h1 class="display-4">Welcome to the Art Gallery</h1>
+      <p class="lead">Discover iconic masterpieces and explore a world of creativity. Join us today!</p>
+      <div class="mt-4">
+        <a href="signup.html" class="btn btn-primary btn-lg mx-2">Sign Up</a>
+        <a href="login.html" class="btn btn-outline-primary btn-lg mx-2">Login</a>
+        <a href="art-display.html" class="btn btn-secondary btn-lg mx-2">Visit Gallery</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-dark text-white text-center py-3 mt-0">
+    <p>&copy; <span id="year"></span> Art Gallery. All rights reserved.</p>
+  </footer>
+
+  <!-- Scripts -->
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+  <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.9.2/dist/umd/popper.min.js"></script>
+  <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+</body>
+</html>
